@@ -1,4 +1,4 @@
-<img width="640" height="360" alt="broly" src="https://github.com/user-attachments/assets/aab19ded-5224-405c-8a32-8e442e131caa" />
+
 ## NO HEART
 
   
