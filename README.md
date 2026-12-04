@@ -1,10 +1,27 @@
 ## NO HEART
 
-<h2>I USE:</h2>
-  <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/4f124953-89be-4e2c-aaea-638918046f44" />
- <img width="3840" height="3840" alt="image" src="https://github.com/user-attachments/assets/991d3918-2750-4b09-8ecf-909535fad4a4" />
   
-  
-"/>
-</a>
+ 
+
+
+<img width="480" height="260" alt="image" src="https://github.com/user-attachments/assets/fe9e1c4f-14a2-4e14-9fa3-6fe922c53999" />
+
+```yaml
+* YOUR TEXT GOES HERE *
+```
+<h2> 🚀 &nbsp;Some Tools I Have Used and Learned</h2>
+<p align="left">
+<img width="45" height="45" alt="image" src="https://github.com/user-attachments/assets/991d3918-2750-4b09-8ecf-909535fad4a4" />
+<img width="45" height="45" alt="image" src="https://github.com/user-attachments/assets/c032dd45-155a-427a-a261-fddadf56fa60" />
+<img width="45" height="45" alt="image" src="https://github.com/user-attachments/assets/4f124953-89be-4e2c-aaea-638918046f44" />
+<img width="45" height="45" alt="image" src="https://github.com/user-attachments/assets/58e3c225-107c-4a5a-89c3-fa1209c8a800" />
+<img width="45" height="45" alt="image" src="https://github.com/user-attachments/assets/06b45400-c62b-4277-abc3-c7daa7b2589d" />
+</p>
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31vunr6dx57zlrxoyag5a2hn3qzi&cover_image=true&theme=apple&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
+
+
+
+
+
 
