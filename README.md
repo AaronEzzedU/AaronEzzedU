@@ -4,7 +4,8 @@
  
 
 
-<img width="480" height="260" alt="image" src="https://github.com/user-attachments/assets/fe9e1c4f-14a2-4e14-9fa3-6fe922c53999" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/a56ce0db-63d9-468b-bf4c-6997371c8deb" />
+
 
 ```yaml
 * YOUR TEXT GOES HERE *
